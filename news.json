@@ -1,6 +1,28 @@
 {
   "updates": [
     {
+      "id": "youtube-sgExZp503VE",
+      "date": "2027-01-01",
+      "category": "YouTube",
+      "title": "YouTube更新: 【うつけと笑え】織田信長 ― 父の意志を継ぎ尾張の常識を壊す｜戦国HIPHOP",
+      "body": "@戦国下剋上BEATS のYouTubeに新しい動画を公開しました。",
+      "url": "https://www.youtube.com/watch?v=sgExZp503VE",
+      "approved": true,
+      "discord": true,
+      "discordPostedAt": "2027-01-01T10:51:48.853Z"
+    },
+    {
+      "id": "youtube-4D7Td84NHoY",
+      "date": "2027-01-01",
+      "category": "YouTube",
+      "title": "YouTube更新: 織田信長 ― うつけと笑え｜戦国HIPHOP #Shorts",
+      "body": "@戦国下剋上BEATS のYouTubeに新しい動画を公開しました。",
+      "url": "https://www.youtube.com/shorts/4D7Td84NHoY",
+      "approved": true,
+      "discord": true,
+      "discordPostedAt": "2027-01-01T10:51:48.853Z"
+    },
+    {
       "id": "youtube-QBBLQDg_pDA",
       "date": "2026-12-31",
       "category": "YouTube",
