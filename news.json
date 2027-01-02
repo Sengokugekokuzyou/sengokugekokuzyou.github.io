@@ -1,6 +1,17 @@
 {
   "updates": [
     {
+      "id": "youtube-zseYRjg5BDg",
+      "date": "2027-01-01",
+      "category": "YouTube",
+      "title": "YouTube更新: 武田信玄 ― お前が笑って暮らせる明日だ｜戦国HIPHOP #Shorts",
+      "body": "@戦国下剋上BEATS のYouTubeに新しい動画を公開しました。",
+      "url": "https://www.youtube.com/shorts/zseYRjg5BDg",
+      "approved": true,
+      "discord": true,
+      "discordPostedAt": "2027-01-02T00:11:00.695Z"
+    },
+    {
       "id": "youtube-sgExZp503VE",
       "date": "2027-01-01",
       "category": "YouTube",
@@ -10,6 +21,17 @@
       "approved": true,
       "discord": true,
       "discordPostedAt": "2027-01-01T10:51:48.853Z"
+    },
+    {
+      "id": "youtube-Lze8RvUL6Wo",
+      "date": "2027-01-01",
+      "category": "YouTube",
+      "title": "YouTube更新: 【戦国武士の正月】めでたいけれど、休めない｜戦国HIPHOP",
+      "body": "@戦国下剋上BEATS のYouTubeに新しい動画を公開しました。",
+      "url": "https://www.youtube.com/watch?v=Lze8RvUL6Wo",
+      "approved": true,
+      "discord": true,
+      "discordPostedAt": "2027-01-02T00:11:00.695Z"
     },
     {
       "id": "youtube-4D7Td84NHoY",
